@@ -1,7 +1,4 @@
 Ticker,tv_symbol,signal,regime_ok,index_1y_return,prior_1y_return,weeks_of_data,recent_ipo,bar_status,last_bar_week,market_cap,mrs_confirmed,cross_week_confirmed,above_30ma_confirmed,ma_slope_confirmed,vol_spike_confirmed,mrs_live,cross_week_live,above_30ma_live,ma_slope_live,vol_spike_live,last_close,avg_volume
-KITEX.NS,NSE:KITEX,BOTH,True,-0.92,-1.74,157,False,closed,2026-12-14,36841664634.70459,1.45,2026-11-30,True,up,True,1.45,2026-11-30,True,up,True,184.67,15027037
-BLS.NS,NSE:BLS,BOTH,True,-0.92,-9.95,157,False,closed,2026-12-14,119435951244.5777,0.74,2026-12-14,True,down,True,0.74,2026-12-14,True,down,True,290.2,12760281
-SAFARI.NS,NSE:SAFARI,BOTH,True,-0.92,-20.88,157,False,closed,2026-12-14,85374876082.65088,0.33,2026-12-14,True,up,True,0.33,2026-12-14,True,up,True,1742.4,309924
-INDIGOPNTS.NS,NSE:INDIGOPNTS,BOTH,True,-0.92,-7.9,157,False,closed,2026-12-14,52033346428.35242,0.2,2026-11-30,True,up,True,0.2,2026-11-30,True,up,True,1090.1,749523
-PENIND.NS,NSE:PENIND,BOTH,True,-0.92,-10.24,157,False,closed,2026-12-14,23680364039.3275,0.04,2026-12-07,True,up,True,0.04,2026-12-07,True,up,True,175.48,2304177
-TRIDENT.NS,NSE:TRIDENT,BOTH,True,-0.92,-1.49,157,False,closed,2026-12-14,132536142826.98663,0.03,2026-12-07,True,flat,True,0.03,2026-12-07,True,flat,True,26.01,67888214
+BLS.NS,NSE:BLS,BOTH,True,-2.93,-12.85,157,False,closed,2026-12-21,113785169529.30777,0.44,2026-12-14,True,down,True,0.44,2026-12-14,True,down,True,276.47,14233899
+SAFARI.NS,NSE:SAFARI,BOTH,True,-2.93,-24.14,157,False,closed,2026-12-21,82753459756.65088,0.24,2026-12-14,True,up,True,0.24,2026-12-14,True,up,True,1688.9,301754
+AJMERA.NS,NSE:AJMERA,BOTH,True,-2.93,-28.7,157,False,closed,2026-12-21,26842925458.854675,0.06,2026-12-21,True,up,True,0.06,2026-12-21,True,up,True,136.4,3782668
