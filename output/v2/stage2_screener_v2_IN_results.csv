@@ -1,4 +1,4 @@
 Ticker,tv_symbol,signal,regime_ok,index_1y_return,prior_1y_return,weeks_of_data,recent_ipo,bar_status,last_bar_week,market_cap,mrs_confirmed,cross_week_confirmed,above_30ma_confirmed,ma_slope_confirmed,vol_spike_confirmed,mrs_live,cross_week_live,above_30ma_live,ma_slope_live,vol_spike_live,last_close,avg_volume
-BLS.NS,NSE:BLS,BOTH,True,-2.93,-12.85,157,False,closed,2026-12-21,113785169529.30777,0.44,2026-12-14,True,down,True,0.44,2026-12-14,True,down,True,276.47,14233899
-SAFARI.NS,NSE:SAFARI,BOTH,True,-2.93,-24.14,157,False,closed,2026-12-21,82753459756.65088,0.24,2026-12-14,True,up,True,0.24,2026-12-14,True,up,True,1688.9,301754
-AJMERA.NS,NSE:AJMERA,BOTH,True,-2.93,-28.7,157,False,closed,2026-12-21,26842925458.854675,0.06,2026-12-21,True,up,True,0.06,2026-12-21,True,up,True,136.4,3782668
+DIAMONDYD.NS,NSE:DIAMONDYD,BOTH,True,-4.0,-4.46,157,False,closed,2026-12-28,27507776424.800003,0.26,2026-12-28,True,flat,True,0.26,2026-12-28,True,flat,True,1149.4,98964
+BLS.NS,NSE:BLS,BOTH,True,-4.0,-13.69,157,False,closed,2026-12-28,111492756137.7,0.25,2026-12-14,True,up,True,0.25,2026-12-14,True,up,True,270.9,14071193
+SAFARI.NS,NSE:SAFARI,BOTH,True,-4.0,-23.39,157,False,closed,2026-12-28,81180608764.8,0.1,2026-12-14,True,up,True,0.1,2026-12-14,True,up,True,1656.8,302004
